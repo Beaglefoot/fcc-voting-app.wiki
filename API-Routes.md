@@ -1,8 +1,8 @@
-* `GET /logout`
-* `GET /authentication_check`
-* `GET /auth/github`
-* `GET /users/:userID` get all available user info and polls created by user. Requires Authentication.
-* `GET /polls/:pollID` get poll results.
-* `DELETE /polls/:pollID` delete poll if it belongs to user.
-* `POST /polls/:pollID/vote`
-* `POST /polls` create a new poll
+* `GET /api/logout`
+* `GET /api/authentication_check`
+* `GET /api/auth/github`
+* `GET /api/users/:userID` get all available user info and polls created by user. Requires Authentication.
+* `GET /api/polls/:pollID` get poll results.
+* `DELETE /api/polls/:pollID` delete poll if it belongs to user.
+* `POST /api/polls/:pollID/vote`
+* `POST /api/polls` create a new poll
