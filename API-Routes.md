@@ -1,7 +1,8 @@
+* `GET /auth/github`
+* `GET /auth/github/callback`
 * `GET /api/logout`
 * `GET /api/authentication_check`
 * `GET /api/current_user`
-* `GET /api/auth/github`
 * `GET /api/users/:userID` get all available user info and polls created by user. Requires Authentication.
 * `GET /api/polls/:pollID` get poll results.
 * `DELETE /api/polls/:pollID` delete poll if it belongs to user.
